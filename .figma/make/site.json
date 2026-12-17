@@ -1,0 +1,10 @@
+{
+  "description": "Provides a live preview of an imported static HTML app with its original assets, plus verified deployment and deploy-preview setup for project teams.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
